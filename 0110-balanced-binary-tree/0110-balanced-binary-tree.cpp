@@ -21,14 +21,12 @@ public:
         }
 
         int left = height(root->left);
-
         if(left == -1){
             return -1;
         }
 
         int right = height(root->right);
-
-        if(right == -1){
+        if(right==-1){
             return -1;
         }
 
