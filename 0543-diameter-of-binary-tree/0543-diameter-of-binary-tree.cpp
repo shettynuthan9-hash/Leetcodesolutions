@@ -16,13 +16,15 @@ public:
         height(root,diameter);
         return diameter;
     }
-    int height(TreeNode*root,int& diameter){
+
+    int height(TreeNode* root,int& diameter){
         if(root == nullptr){
             return 0;
         }
 
         int left = height(root->left,diameter);
         int right = height(root->right,diameter);
+
         diameter = max(diameter,left+right);
 
         return 1+max(left,right);
